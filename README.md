@@ -4,7 +4,7 @@
 
 I build software where distributed systems, automation, and real-world operations meet. My professional work centers on backend and platform engineering with Java, Spring Boot, Python, AWS, APIs, and event-driven architectures. In parallel, I study Control and Automation Engineering and develop open-source research around dynamic simulation, industrial protocols, and supervisory control.
 
-[LinkedIn](https://www.linkedin.com/in/matheus-corteletti/) · [Green Cinnamon Labs](https://github.com/Green-Cinnamon-Labs)
+**[Portfolio (English)](https://batchuka.github.io/en/)** · [LinkedIn](https://www.linkedin.com/in/matheus-corteletti/) · [Green Cinnamon Labs](https://github.com/Green-Cinnamon-Labs)
 
 ## What I work on
 
