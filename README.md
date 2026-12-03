@@ -13,23 +13,33 @@ I build software where distributed systems, automation, and real-world operation
 - **Industrial computing** - process simulation, OPC-UA, control systems, Kubernetes operators, and human-machine interfaces.
 - **Technical leadership** - architecture, code review, incident response, and helping engineering teams turn operational problems into maintainable software.
 
-## Selected public work
+## Research lines
 
-### [monjolo](https://github.com/Green-Cinnamon-Labs/monjolo)
+My research lives in [Green Cinnamon Labs](https://github.com/Green-Cinnamon-Labs), an open-source lab I maintain, organized in research lines. Three of them share one simulated plant: the Tennessee Eastman process, rewritten in Rust ([`spec-tennessee-eastman`](https://github.com/Batchuka/spec-tennessee-eastman) records how it was built).
 
-A deterministic Rust runtime for continuous dynamic process simulation, with composable models, RK4 integration, reusable sensor and actuator blocks, supervised execution, and optional OPC-UA integration. It is the reusable simulation foundation extracted from my Tennessee Eastman research.
+### Gajeiro · Industrial supervision with Kubernetes
+My Control and Automation Engineering thesis (approved with honors): declarative supervision of the Tennessee Eastman process, judging the plant against a cost function and loop quality over OPC UA. A paper based on it was submitted to IEEE ICIT 2027.
+- [`plant-supervisor`](https://github.com/Green-Cinnamon-Labs/plant-supervisor): Kubernetes controller (Go) that evaluates the plant against a policy declared as resources and writes the verdict to its status, never to the plant.
+- [`gajeiro-research`](https://github.com/Batchuka/gajeiro-research): the thesis research and the papers derived from it.
 
-### [Tennessee Eastman CPS Lab](https://github.com/Green-Cinnamon-Labs/spec-tennessee-eastman)
+### Monjolo · Dynamic systems simulation
+- [`monjolo`](https://github.com/Green-Cinnamon-Labs/monjolo): deterministic Rust runtime for continuous process simulation, with composable models, RK4 integration and an OPC UA adapter.
+- [`tep-plant`](https://github.com/Green-Cinnamon-Labs/tep-plant): the Tennessee Eastman plant built on it.
+- [`tep-optimizer`](https://github.com/Green-Cinnamon-Labs/tep-optimizer): steady-state economic optimizer (Ricker, 1995) that calls the plant model as an HTTP function.
 
-My Control and Automation Engineering thesis project: a multi-repository cyber-physical system built around the Tennessee Eastman Process benchmark. The work brings together process simulation in Rust, industrial interfaces, a Kubernetes supervisory operator in Go, a web HMI, and reproducible experiment records.
+### Hefesto · Supervisory applications
+- [`tep-ihm`](https://github.com/Green-Cinnamon-Labs/tep-ihm): web HMI following ISA-101, with the live process diagram, the supervisor's verdict and recorded sessions.
+- [`tep-historian`](https://github.com/Green-Cinnamon-Labs/tep-historian): collects every OPC UA signal and serves window statistics and per-loop performance over HTTP.
 
-### [arXiv Indexor](https://github.com/Batchuka/arxiv-indexor-webservice)
+### Mnemósine and Pítia · AI engineering and quantum computing
+- [`lab-latent-memory`](https://github.com/Green-Cinnamon-Labs/lab-latent-memory): experiments on persistent latent memory for language models.
+- [`spec-pitia`](https://github.com/Green-Cinnamon-Labs/spec-pitia): a reproducible, question-driven notebook on translating real problems into quantum circuits.
 
-A Python service that indexes new arXiv papers, separates free ingestion from model-assisted ranking, estimates inference cost before execution, stores results incrementally, and exposes a web interface for review and history.
+## Backend and platform
 
-## Green Cinnamon Labs
-
-I maintain [Green Cinnamon Labs](https://github.com/Green-Cinnamon-Labs), an independent open-source laboratory for projects designed to grow beyond a single author's portfolio. The lab hosts reusable software, documented experiments, and collaborative research in dynamic systems, industrial computing, distributed control, and experimental machine learning.
+- [`demo-event-driven`](https://github.com/Batchuka/demo-event-driven): an orchestrator and three microservices (finance, customs clearance, logistics) that react to each other's events, in Spring Boot with Docker Compose.
+- [`spec-hermes`](https://github.com/Batchuka/spec-hermes) *(in progress)*: an equipment financing process on AWS event buses (EventBridge, SQS, Lambda, Spring Boot), one service per business domain, driven by use cases and ADRs.
+- [`PyTRobot`](https://github.com/Batchuka/rpa-stateMachine-framework): Python RPA framework built on a transactional state machine, with its own CLI. Born at WM Trading.
 
 ## Core technologies
 
